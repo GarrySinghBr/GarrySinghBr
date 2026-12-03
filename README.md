@@ -1,6 +1,6 @@
 ### Hi, I'm Garry 👋
 
-I'm a Machine Learning Engineer at [Kinaxis](https://www.kinaxis.com/), working on time-series demand forecasting. Studying CS at Carleton University. 
+I'm a Machine Learning Engineer at [Kinaxis](https://www.kinaxis.com/), working on time-series demand forecasting. Also wrapping up CS at Carleton University. 
 
 My work has spanned modelling, LLM agents, distributed systems and embedded software, with prior experience at [Ericsson](https://www.ericsson.com/), [Telesat](https://www.telesat.com/) and the [National Research Council of Canada](https://nrc.canada.ca/). 
 
