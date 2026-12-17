@@ -2,7 +2,7 @@
 
 ML Engineer at [Kinaxis](https://www.kinaxis.com/) · CS @ Carleton University
 
-Currently exploring **Game Theory & LLM Research**, alongside **Classical ML** (time-series & tabular models), and building **delphi** ([askdelphi.ca](https://askdelphi.ca)).
+Currently exploring **Game Theory & LLM Research**, and building **delphi** ([askdelphi.ca](https://askdelphi.ca)).
 
 Always love to chat - feel free to reach out.
 
